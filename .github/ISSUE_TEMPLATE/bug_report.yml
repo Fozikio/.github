@@ -1,0 +1,73 @@
+name: Bug Report
+description: Something isn't working as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please fill out what you can — the more detail, the faster we can help.
+
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package
+      description: Which package is affected?
+      options:
+        - cortex-engine
+        - "@fozikio/tools-threads"
+        - "@fozikio/tools-journal"
+        - "@fozikio/tools-content"
+        - "@fozikio/tools-evolution"
+        - "@fozikio/tools-social"
+        - "@fozikio/tools-graph"
+        - "@fozikio/tools-maintenance"
+        - "@fozikio/tools-vitals"
+        - "@fozikio/tools-reasoning"
+        - "@fozikio/reflex"
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug. What did you expect vs what actually happened?
+      placeholder: "I expected X but got Y..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps to reproduce the issue.
+      placeholder: |
+        1. Install cortex-engine
+        2. Call observe() with...
+        3. Error appears...
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Your setup details.
+      placeholder: |
+        - Node: 20.x
+        - OS: Ubuntu 24.04
+        - cortex-engine: 0.4.2
+        - LLM platform: Claude Code / Cursor / etc.
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or error output
+      description: Paste any error messages or stack traces.
+      render: shell
+    validations:
+      required: false

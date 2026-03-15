@@ -1,0 +1,40 @@
+name: Question
+description: Ask a question about using Fozikio tools
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Questions are welcome! For broader discussions, consider using [GitHub Discussions](https://github.com/Fozikio/cortex-engine/discussions) instead.
+
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - Getting started / setup
+        - cortex-engine usage
+        - Plugin development
+        - MCP integration
+        - Deployment (Cloud Run, self-hosted)
+        - Agent architecture
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What do you need help with?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: What have you tried?
+      description: Any docs, code, or approaches you've already looked at.
+    validations:
+      required: false
