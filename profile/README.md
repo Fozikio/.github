@@ -4,7 +4,7 @@ Software made for its maker's own use first, then shared.
 
 **[Limen Tab](https://microsoftedge.microsoft.com/addons/detail/nphffkjfejcjooiilglmgblbnabfcbce)** is a new tab page with a live sky, for Microsoft Edge.
 
-### Finished
+### Retired experiments
 
 These are archived. The packages stay on npm, and nobody is maintaining them.
 
